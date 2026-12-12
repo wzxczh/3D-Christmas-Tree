@@ -1,16 +1,12 @@
 /*
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Embedder-Policy: require-corp
-  X-Content-Type-Options: nosniff
 
 *.wasm
   Content-Type: application/wasm
-
 *.task
   Content-Type: application/octet-stream
-
 *.glb
   Content-Type: model/gltf-binary
-
 *.hdr
   Content-Type: image/vnd.radiance
