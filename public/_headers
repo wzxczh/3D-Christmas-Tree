@@ -2,11 +2,14 @@
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Embedder-Policy: require-corp
 
-*.wasm
+/*.wasm
   Content-Type: application/wasm
-*.task
+
+/*.task
   Content-Type: application/octet-stream
-*.glb
+
+/*.glb
   Content-Type: model/gltf-binary
-*.hdr
+
+/*.hdr
   Content-Type: image/vnd.radiance
